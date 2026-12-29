@@ -1,6 +1,6 @@
 /* Physics Quest — fonctionnement hors connexion. Fichier généré par scripts/app-sw.mjs. */
-const CACHE = "physics-quest-e58279db3be2";
-const FILES = ["./","./app.webmanifest","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./lab-CyTd0a_A.css","./lab-RNeNuXR5.js","./third-party-notices.txt"];
+const CACHE = "physics-quest-73346b0bdd16";
+const FILES = ["./","./app.webmanifest","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./lab-CDrcl3mA.css","./lab-_xdf_Cw-.js","./third-party-notices.txt"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
