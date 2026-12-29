@@ -113,3 +113,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+========================================================================
+Lettres du logo / Logo lettering — SIL Open Font License 1.1 (https://openfontlicense.org)
+========================================================================
+
+Poppins — Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+Cormorant Garamond — Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+Lettres converties en dessins ; aucun fichier de police n'est livré. / Letters converted to outlines; no font file is shipped.
