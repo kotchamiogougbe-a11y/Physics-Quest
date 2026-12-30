@@ -1,7 +1,7 @@
 /* Physics Quest — fonctionnement hors connexion. Fichier généré par scripts/app-sw.mjs. */
-const CACHE = "physics-quest-98a76c1c7f88";
-const FILES = ["./","./app.webmanifest","./icon-180.png","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./lab-B019q1Wc.css","./lab-vZ5Ci7qJ.js","./launch.js","./third-party-notices.txt"];
-const LAZY = ["./view3d-vpS-g_YU.js"], LAZY_BYTES = 599157, KEEP = "./garder-la-3d", ASKS = "./version-au-choix";
+const CACHE = "physics-quest-f4e72ad34599";
+const FILES = ["./","./app.webmanifest","./icon-180.png","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./lab-BlZW7O31.js","./lab-CKq7IXp7.css","./lab-wGo5jFSr.js","./launch.js","./third-party-notices.txt"];
+const LAZY = ["./view3d-DVdDGOWF.js"], LAZY_BYTES = 599166, KEEP = "./garder-la-3d", ASKS = "./version-au-choix";
 const fresh = (u) => new Request(u, { cache: "reload" });
 // la personne a demandé la 3D hors connexion : elle suit les nouvelles versions
 const save3d = (c) => c.addAll(LAZY.map(fresh)).then(() => c.put(KEEP, new Response("1")));
